@@ -1,0 +1,1254 @@
+[Sora]
+name_ja = "ときのそら"
+color = "#245EFF"
+group = "hololive"
+
+[Roboco]
+name_ja = "ロボ子さん"
+color = "#A36694"
+group = "hololive"
+
+[AZKi]
+name_ja = "AZKi"
+color = "#F4348B"
+group = "hololive"
+
+[Miko]
+name_ja = "さくらみこ"
+color = "#FF9CB4"
+group = "hololive"
+
+[Suisei]
+name_ja = "星街すいせい"
+color = "#50E5F9"
+group = "hololive"
+
+[Akirose]
+name_ja = "アキ・ローゼンタール"
+color = "#FF1C9A"
+group = "hololive"
+
+[Haachama]
+name_ja = "赤井はあと"
+color = "#FC123F"
+group = "hololive"
+
+[Fubuki]
+name_ja = "白上フブキ"
+color = "#76DFFF"
+group = "hololive"
+
+[Matsuri]
+name_ja = "夏色まつり"
+color = "#FFA227"
+group = "hololive"
+
+[Mel]
+name_ja = "夜空メル"
+color = "#FFDD17"
+group = "hololive"
+
+[Ayame]
+name_ja = "百鬼あやめ"
+color = "#ED3A4F"
+group = "hololive"
+
+[Choco]
+name_ja = "癒月ちょこ"
+color = "#FF6E9B"
+group = "hololive"
+
+[Subaru]
+name_ja = "大空スバル"
+color = "#E0FF2C"
+group = "hololive"
+
+[Aqua]
+name_ja = "湊あくあ"
+color = "#FFA6EA"
+group = "hololive"
+
+[Shion]
+name_ja = "紫咲シオン"
+color = "#AD6CE0"
+group = "hololive"
+
+[Mio]
+name_ja = "大神ミオ"
+color = "#FF314A"
+group = "hololive"
+
+[Okayu]
+name_ja = "猫又おかゆ"
+color = "#E27DFD"
+group = "hololive"
+
+[Korone]
+name_ja = "戌神ころね"
+color = "#FFCC29"
+group = "hololive"
+
+[Pekora]
+name_ja = "兎田ぺこら"
+color = "#88D2FF"
+group = "hololive"
+
+[Flare]
+name_ja = "不知火フレア"
+color = "#FF5028"
+group = "hololive"
+
+[Noel]
+name_ja = "白銀ノエル"
+color = "#ACABB2"
+group = "hololive"
+
+[Marine]
+name_ja = "宝鐘マリン"
+color = "#CA3C28"
+group = "hololive"
+
+[Rushia]
+name_ja = "潤羽るしあ"
+color = "#30F9D2"
+group = "hololive"
+
+[Kanata]
+name_ja = "天音かなた"
+color = "#99D8FF"
+group = "hololive"
+
+[Watame]
+name_ja = "角巻わため"
+color = "#FFF29E"
+group = "hololive"
+
+[Towa]
+name_ja = "常闇トワ"
+color = "#CABAFF"
+group = "hololive"
+
+[Luna]
+name_ja = "姫森ルーナ"
+color = "#FE84C2"
+group = "hololive"
+
+[Coco]
+name_ja = "桐生ココ"
+color = "#FE8B04"
+group = "hololive"
+
+[Lamy]
+name_ja = "雪花ラミィ"
+color = "#6BCDF8"
+group = "hololive"
+
+[Nene]
+name_ja = "桃鈴ねね"
+color = "#FFB65D"
+group = "hololive"
+
+[Botan]
+name_ja = "獅白ぼたん"
+color = "#A3E5CF"
+group = "hololive"
+
+[Polka]
+name_ja = "尾丸ポルカ"
+color = "#CF2830"
+group = "hololive"
+
+[Aloe]
+name_ja = "魔乃アロエ"
+color = "#F08BC4"
+group = "hololive"
+
+[Laplus]
+name_ja = "ラプラス・ダークネス"
+color = "#936CC6"
+group = "hololive"
+
+[Lui]
+name_ja = "鷹嶺ルイ"
+color = "#831550"
+group = "hololive"
+
+[Koyori]
+name_ja = "博衣こより"
+color = "#FFACD3"
+group = "hololive"
+
+[Chloe]
+name_ja = "沙花叉クロヱ"
+color = "#CF4C4A"
+group = "hololive"
+
+[Iroha]
+name_ja = "風真いろは"
+color = "#93DCD8"
+group = "hololive"
+
+[Ao]
+name_ja = "火威青"
+color = "#1D3467"
+group = "hololive"
+
+[Kanade]
+name_ja = "音乃瀬奏"
+color = "#FFE7B5"
+group = "hololive"
+
+[Ririka]
+name_ja = "一条莉々華"
+color = "#F47DA9"
+group = "hololive"
+
+[Raden]
+name_ja = "儒烏風亭らでん"
+color = "#3C7C71"
+group = "hololive"
+
+[Hajime]
+name_ja = "轟はじめ"
+color = "#B6B9FF"
+group = "hololive"
+
+[Riona]
+name_ja = "響咲リオナ"
+color = "#FE3480"
+group = "hololive"
+
+[Niko]
+name_ja = "虎金妃笑虎"
+color = "#F58017"
+group = "hololive"
+
+[Su]
+name_ja = "水宮枢"
+color = "#71E5FF"
+group = "hololive"
+
+[Chihaya]
+name_ja = "輪堂千速"
+color = "#37BABA"
+group = "hololive"
+
+[Vivi]
+name_ja = "綺々羅々ヴィヴィ"
+color = "#FF90CC"
+group = "hololive"
+
+[Mito]
+name_ja = "月ノ美兎"
+color = "#E43F3B"
+group = "nijisanji"
+
+[Chihiro]
+name_ja = "勇気ちひろ"
+color = "#7BB3EE"
+group = "nijisanji"
+
+[Elu]
+name_ja = "える"
+color = "#E2364F"
+group = "nijisanji"
+
+[Kaede]
+name_ja = "樋口楓"
+color = "#FBAF71"
+group = "nijisanji"
+
+[Rin]
+name_ja = "静凛"
+color = "#745399"
+group = "nijisanji"
+
+[Hajiki]
+name_ja = "渋谷ハジメ"
+color = "#D7FAD7"
+group = "nijisanji"
+
+[Aki]
+name_ja = "鈴谷アキ"
+color = "#F2F9C3"
+group = "nijisanji"
+
+[Moira]
+name_ja = "モイラ"
+color = "#91ABD0"
+group = "nijisanji"
+
+[Utako]
+name_ja = "鈴鹿詩子"
+color = "#FA4F62"
+group = "nijisanji"
+
+[Ichigo]
+name_ja = "宇志海いちご"
+color = "#FFCACE"
+group = "nijisanji"
+
+[Mugi]
+name_ja = "家長むぎ"
+color = "#FF899D"
+group = "nijisanji"
+
+[Riri]
+name_ja = "夕陽リリ"
+color = "#BFFFFF"
+group = "nijisanji"
+
+[Alice]
+name_ja = "物述有栖"
+color = "#81D4E2"
+group = "nijisanji"
+
+[Tamaki]
+name_ja = "文野環"
+color = "#EBDDB4"
+group = "nijisanji"
+
+[Gaku]
+name_ja = "伏見ガク"
+color = "#FFCB5B"
+group = "nijisanji"
+
+[Gilzaren]
+name_ja = "ギルザレンⅢ世"
+color = "#002FA7"
+group = "nijisanji"
+
+[Kenmochi]
+name_ja = "剣持刀也"
+color = "#A590AF"
+group = "nijisanji"
+
+[Kazaki]
+name_ja = "森中花咲"
+color = "#C8F39A"
+group = "nijisanji"
+
+[Kanae]
+name_ja = "叶"
+color = "#ABD3D8"
+group = "nijisanji"
+
+[Youko]
+name_ja = "赤羽葉子"
+color = "#CA636C"
+group = "nijisanji"
+
+[Dola]
+name_ja = "ドーラ"
+color = "#A83E4A"
+group = "nijisanji"
+
+[Umiyashanokami]
+name_ja = "海夜叉神"
+color = "#7DC5ED"
+group = "nijisanji"
+
+[Azuma]
+name_ja = "名伽尾アズマ"
+color = "#F7A57D"
+group = "nijisanji"
+
+[Kasumi]
+name_ja = "出雲霞"
+color = "#A9D6E3"
+group = "nijisanji"
+
+[Kyoko]
+name_ja = "轟京子"
+color = "#E66186"
+group = "nijisanji"
+
+[Claire]
+name_ja = "シスター・クレア"
+color = "#DFC6A8"
+group = "nijisanji"
+
+[Chaika]
+name_ja = "花畑チャイカ"
+color = "#40CF84"
+group = "nijisanji"
+
+[Yashiro]
+name_ja = "社築"
+color = "#B6C6F2"
+group = "nijisanji"
+
+[Momo]
+name_ja = "安土桃"
+color = "#F295CE"
+group = "nijisanji"
+
+[Masaru]
+name_ja = "鈴木勝"
+color = "#7B788A"
+group = "nijisanji"
+
+[Ryushen]
+name_ja = "緑仙"
+color = "#5DCCAB"
+group = "nijisanji"
+
+[Kou]
+name_ja = "卯月コウ"
+color = "#F9E97A"
+group = "nijisanji"
+
+[Yuzu]
+name_ja = "八朔ゆず"
+color = "#FCCA4D"
+group = "nijisanji"
+
+[Sasaki]
+name_ja = "笹木咲"
+color = "#EF9AAF"
+group = "nijisanji"
+
+[Moruru]
+name_ja = "闇夜乃モルル"
+color = "#EC4676"
+group = "nijisanji"
+
+[Himawari]
+name_ja = "本間ひまわり"
+color = "#FBE340"
+group = "nijisanji"
+
+[Ririmu]
+name_ja = "魔界ノりりむ"
+color = "#EF6F94"
+group = "nijisanji"
+
+[Kuzuha]
+name_ja = "葛葉"
+color = "#ACA7BB"
+group = "nijisanji"
+
+[Setsuna]
+name_ja = "雪汝"
+color = "#85AFE9"
+group = "nijisanji"
+
+[Shiina]
+name_ja = "椎名唯華"
+color = "#F1C8DE"
+group = "nijisanji"
+
+[Kanda]
+name_ja = "神田笑一"
+color = "#F4D35B"
+group = "nijisanji"
+
+[Hina]
+name_ja = "飛鳥ひな"
+color = "#FAD8DC"
+group = "nijisanji"
+
+[Air]
+name_ja = "春崎エアル"
+color = "#4B5F9E"
+group = "nijisanji"
+
+[Sayo]
+name_ja = "雨森小夜"
+color = "#756F7D"
+group = "nijisanji"
+
+[Rion]
+name_ja = "鷹宮リオン"
+color = "#CC3D7B"
+group = "nijisanji"
+
+[Maimoto]
+name_ja = "舞元啓介"
+color = "#094078"
+group = "nijisanji"
+
+[Mikoto]
+name_ja = "竜胆尊"
+color = "#745BFF"
+group = "nijisanji"
+
+[Debiru]
+name_ja = "でびでび・でびる"
+color = "#444C7D"
+group = "nijisanji"
+
+[Ritsuki]
+name_ja = "桜凛月"
+color = "#C57FC7"
+group = "nijisanji"
+
+[Chima]
+name_ja = "町田ちま"
+color = "#80C8EF"
+group = "nijisanji"
+
+[Shizuku]
+name_ja = "月見しずく"
+color = "#E354AF"
+group = "nijisanji"
+
+[Rikiichi]
+name_ja = "ジョー・力一"
+color = "#D598DD"
+group = "nijisanji"
+
+[China]
+name_ja = "遠北千南"
+color = "#FCC5DC"
+group = "nijisanji"
+
+[Naru]
+name_ja = "成瀬鳴"
+color = "#E06489"
+group = "nijisanji"
+
+[Belmond]
+name_ja = "ベルモンド・バンデラス"
+color = "#683D46"
+group = "nijisanji"
+
+[Rine]
+name_ja = "矢車りね"
+color = "#FEECD8"
+group = "nijisanji"
+
+[Yumeoi]
+name_ja = "夢追翔"
+color = "#AC324B"
+group = "nijisanji"
+
+[Shiba]
+name_ja = "黒井しば"
+color = "#585C82"
+group = "nijisanji"
+
+[Meiji]
+name_ja = "童田明治"
+color = "#E34E4F"
+group = "nijisanji"
+
+[Chitose]
+name_ja = "久遠千歳"
+color = "#FBD5F1"
+group = "nijisanji"
+
+[Gundo]
+name_ja = "郡道美玲"
+color = "#A20063"
+group = "nijisanji"
+
+[Roa]
+name_ja = "夢月ロア"
+color = "#D8368D"
+group = "nijisanji"
+
+[Onomachi]
+name_ja = "小野町春香"
+color = "#FF336E"
+group = "nijisanji"
+
+[Tsumugu]
+name_ja = "語部紡"
+color = "#07A4E3"
+group = "nijisanji"
+
+[Miyako]
+name_ja = "瀬戸美夜子"
+color = "#C4FF2B"
+group = "nijisanji"
+
+[Gibara]
+name_ja = "御伽原江良"
+color = "#FFBE5C"
+group = "nijisanji"
+
+[Toko]
+name_ja = "戌亥とこ"
+color = "#92F3A4"
+group = "nijisanji"
+
+[Ange]
+name_ja = "アンジュ・カトリーナ"
+color = "#C83C35"
+group = "nijisanji"
+
+[Lize]
+name_ja = "リゼ・ヘルエスタ"
+color = "#42FFFF"
+group = "nijisanji"
+
+[Akina]
+name_ja = "三枝明那"
+color = "#F03C32"
+group = "nijisanji"
+
+[Manami]
+name_ja = "愛園愛美"
+color = "#F98FB7"
+group = "nijisanji"
+
+[Mahiro]
+name_ja = "雪城眞尋"
+color = "#B4E9FF"
+group = "nijisanji"
+
+[Ruru]
+name_ja = "鈴原るる"
+color = "#D7AFA8"
+group = "nijisanji"
+
+[Levi]
+name_ja = "レヴィ・エリファ"
+color = "#FF5A00"
+group = "nijisanji"
+
+[Ebio]
+name_ja = "エクス・アルビオ"
+color = "#5C9BBC"
+group = "nijisanji"
+
+[Hayama]
+name_ja = "葉山舞鈴"
+color = "#72D5CE"
+group = "nijisanji"
+
+[Nui]
+name_ja = "ニュイ・ソシエール"
+color = "#D24E5F"
+group = "nijisanji"
+
+[Hakase]
+name_ja = "葉加瀬冬雪"
+color = "#EEFFFF"
+group = "nijisanji"
+
+[Kagami]
+name_ja = "加賀美ハヤト"
+color = "#B9ADB9"
+group = "nijisanji"
+
+[Rena]
+name_ja = "夜見れな"
+color = "#F7265A"
+group = "nijisanji"
+
+[Mayuzumi]
+name_ja = "黛灰"
+color = "#086776"
+group = "nijisanji"
+
+[Ars]
+name_ja = "アルス・アルマル"
+color = "#7FD6E2"
+group = "nijisanji"
+
+[Uiha]
+name_ja = "相羽ういは"
+color = "#324CAC"
+group = "nijisanji"
+
+[Amamya]
+name_ja = "天宮こころ"
+color = "#C5EDFF"
+group = "nijisanji"
+
+[Eli]
+name_ja = "エリー・コニファー"
+color = "#DAFFF9"
+group = "nijisanji"
+
+[Pute]
+name_ja = "ラトナ・プティ"
+color = "#F36C21"
+group = "nijisanji"
+
+[Sou]
+name_ja = "早瀬走"
+color = "#AA7BE8"
+group = "nijisanji"
+
+[Sukoya]
+name_ja = "健屋花那"
+color = "#FF2FA2"
+group = "nijisanji"
+
+[Shellin]
+name_ja = "シェリン・バーガンディ"
+color = "#6C2735"
+group = "nijisanji"
+
+[Fumi]
+name_ja = "フミ"
+color = "#F4E49D"
+group = "nijisanji"
+
+[Hoshikawa]
+name_ja = "星川サラ"
+color = "#FAB80D"
+group = "nijisanji"
+
+[Karuta]
+name_ja = "山神カルタ"
+color = "#384B5A"
+group = "nijisanji"
+
+[Emma]
+name_ja = "えま★おうがすと"
+color = "#B32F51"
+group = "nijisanji"
+
+[Luis]
+name_ja = "ルイス・キャミー"
+color = "#E86A74"
+group = "nijisanji"
+
+[Mao]
+name_ja = "魔使マオ"
+color = "#C93965"
+group = "nijisanji"
+
+[Fuwa]
+name_ja = "不破湊"
+color = "#BF69F4"
+group = "nijisanji"
+
+[Tomoe]
+name_ja = "白雪巴"
+color = "#6E3FE7"
+group = "nijisanji"
+
+[Gwelu]
+name_ja = "グウェル・オス・ガール"
+color = "#F04B2D"
+group = "nijisanji"
+
+[Mashiro]
+name_ja = "ましろ爻"
+color = "#1E2232"
+group = "nijisanji"
+
+[Naraka]
+name_ja = "奈羅花"
+color = "#A02655"
+group = "nijisanji"
+
+[Natsume]
+name_ja = "来栖夏芽"
+color = "#8AD1EF"
+group = "nijisanji"
+
+[Furen]
+name_ja = "フレン・E・ルスタリオ"
+color = "#EC1D2F"
+group = "nijisanji"
+
+[Melissa]
+name_ja = "メリッサ・キンレンカ"
+color = "#D3F377"
+group = "nijisanji"
+
+[Ibrahim]
+name_ja = "イブラヒム"
+color = "#7CA1F0"
+group = "nijisanji"
+
+[Nagao]
+name_ja = "長尾景"
+color = "#625DA1"
+group = "nijisanji"
+
+[Genzuki]
+name_ja = "弦月藤士郎"
+color = "#B43246"
+group = "nijisanji"
+
+[Kaida]
+name_ja = "甲斐田晴"
+color = "#4DD7E3"
+group = "nijisanji"
+
+[Kirame]
+name_ja = "空星きらめ"
+color = "#44DDF4"
+group = "nijisanji"
+
+[Meiro]
+name_ja = "金魚坂めいろ"
+color = "#FED5D7"
+group = "nijisanji"
+
+[Akane]
+name_ja = "朝日南アカネ"
+color = "#B7282E"
+group = "nijisanji"
+
+[Sango]
+name_ja = "周央サンゴ"
+color = "#EF8468"
+group = "nijisanji"
+
+[Kohaku]
+name_ja = "東堂コハク"
+color = "#EA930A"
+group = "nijisanji"
+
+[Hisui]
+name_ja = "北小路ヒスイ"
+color = "#38B48B"
+group = "nijisanji"
+
+[Chigusa]
+name_ja = "西園チグサ"
+color = "#3A8FB7"
+group = "nijisanji"
+
+[Axia]
+name_ja = "アクシア・クローネ"
+color = "#00A6FE"
+group = "nijisanji"
+
+[Lauren]
+name_ja = "ローレン・イロアス"
+color = "#C10E49"
+group = "nijisanji"
+
+[Leos]
+name_ja = "レオス・ヴィンセント"
+color = "#234A87"
+group = "nijisanji"
+
+[Oliver]
+name_ja = "オリバー・エバンス"
+color = "#BCC37E"
+group = "nijisanji"
+
+[Lain]
+name_ja = "レイン・パターソン"
+color = "#F74848"
+group = "nijisanji"
+
+[Muyu]
+name_ja = "天ヶ瀬むゆ"
+color = "#FA5578"
+group = "nijisanji"
+
+[Nei]
+name_ja = "先斗寧"
+color = "#5A7DFF"
+group = "nijisanji"
+
+[Yotsuha]
+name_ja = "海妹四葉"
+color = "#FFE632"
+group = "nijisanji"
+
+[Salome]
+name_ja = "壱百満天原サロメ"
+color = "#CD3796"
+group = "nijisanji"
+
+[Kanato]
+name_ja = "風楽奏斗"
+color = "#F0F0F5"
+group = "nijisanji"
+
+[Hibari]
+name_ja = "渡会雲雀"
+color = "#192332"
+group = "nijisanji"
+
+[Shikinagi]
+name_ja = "四季凪アキラ"
+color = "#235AAA"
+group = "nijisanji"
+
+[Seraph]
+name_ja = "セラフ・ダズルガーデン"
+color = "#DC3C41"
+group = "nijisanji"
+
+[Toru]
+name_ja = "小清水透"
+color = "#CDA5FF"
+group = "nijisanji"
+
+[Akari]
+name_ja = "獅子堂あかり"
+color = "#FFD728"
+group = "nijisanji"
+
+[Roco]
+name_ja = "鏑木ろこ"
+color = "#198CAA"
+group = "nijisanji"
+
+[Rika]
+name_ja = "五十嵐梨花"
+color = "#FF8C3C"
+group = "nijisanji"
+
+[Nozomi]
+name_ja = "石神のぞみ"
+color = "#E6325F"
+group = "nijisanji"
+
+[Sophia]
+name_ja = "ソフィア・ヴァレンタイン"
+color = "#C8C3DC"
+group = "nijisanji"
+
+[Meruto]
+name_ja = "倉持めると"
+color = "#EB4682"
+group = "nijisanji"
+
+[Ittetsu]
+name_ja = "佐伯イッテツ"
+color = "#8C4664"
+group = "nijisanji"
+
+[Wen]
+name_ja = "赤城ウェン"
+color = "#FF8C9B"
+group = "nijisanji"
+
+[Rito]
+name_ja = "宇佐美リト"
+color = "#FAC31E"
+group = "nijisanji"
+
+[Mana]
+name_ja = "緋八マナ"
+color = "#64C8F0"
+group = "nijisanji"
+
+[Sho]
+name_ja = "星導ショウ"
+color = "#A58CDC"
+group = "nijisanji"
+
+[Kagetsu]
+name_ja = "叢雲カゲツ"
+color = "#6EB487"
+group = "nijisanji"
+
+[Rou]
+name_ja = "小柳ロウ"
+color = "#5A5FAA"
+group = "nijisanji"
+
+[Rai]
+name_ja = "伊波ライ"
+color = "#DCFF50"
+group = "nijisanji"
+
+[Tachitsute]
+name_ja = "立伝都々"
+color = "#C31E5A"
+group = "nijisanji"
+
+[Ruri]
+name_ja = "栞葉るり"
+color = "#2887FF"
+group = "nijisanji"
+
+[Milan]
+name_ja = "ミラン・ケストレル"
+color = "#2C35BD"
+group = "nijisanji"
+
+[Yusei]
+name_ja = "北見遊征"
+color = "#FF6E1E"
+group = "nijisanji"
+
+[Kaisei]
+name_ja = "魁星"
+color = "#0C6F72"
+group = "nijisanji"
+
+[Ness]
+name_ja = "榊ネス"
+color = "#C2AAE6"
+group = "nijisanji"
+
+[Riko]
+name_ja = "司賀りこ"
+color = "#FFE36C"
+group = "nijisanji"
+
+[Nana]
+name_ja = "珠乃井ナナ"
+color = "#63AED9"
+group = "nijisanji"
+
+[Kisara]
+name_ja = "綺沙良"
+color = "#846FC7"
+group = "nijisanji"
+
+[Momone]
+name_ja = "梢桃音"
+color = "#FFC6E2"
+group = "nijisanji"
+
+[Runrun]
+name_ja = "ルンルン"
+color = "#D8E9FC"
+group = "nijisanji"
+
+[Suzuna]
+name_ja = "七瀬すず菜"
+color = "#9DD9B9"
+group = "nijisanji"
+
+[Berry]
+name_ja = "早乙女ベリー"
+color = "#DF6D7C"
+group = "nijisanji"
+
+[Tamako]
+name_ja = "雲母たまこ"
+color = "#FFD264"
+group = "nijisanji"
+
+[Soma]
+name_ja = "酒寄颯馬"
+color = "#BA6EA5"
+group = "nijisanji"
+
+[Trout]
+name_ja = "渚トラウト"
+color = "#77B6C2"
+group = "nijisanji"
+
+[Hitotsubashi]
+name_ja = "一橋綾人"
+color = "#9FCEC9"
+group = "nijisanji"
+
+[Sakyo]
+name_ja = "五木左京"
+color = "#F3A4A9"
+group = "nijisanji"
+
+[Nonoha]
+name_ja = "十河ののは"
+color = "#7DC7B0"
+group = "nijisanji"
+
+[Shino]
+name_ja = "夜牛詩乃"
+color = "#BD81D4"
+group = "nijisanji"
+
+[Mikaru]
+name_ja = "蝸堂みかる"
+color = "#FFE673"
+group = "nijisanji"
+
+[Miku]
+name_ja = "猫屋敷美紅"
+color = "#FF8C73"
+group = "nijisanji"
+
+[Reo]
+name_ja = "皇れお"
+color = "#EEB1CC"
+group = "nijisanji"
+
+[Yuno]
+name_ja = "篠宮ゆの"
+color = "#AAD9F4"
+group = "nijisanji"
+
+[Isumi]
+name_ja = "城瀬いすみ"
+color = "#E5E2F6"
+group = "nijisanji"
+
+[Tsubasa]
+name_ja = "花籠つばさ"
+color = "#818FBF"
+group = "nijisanji"
+
+[Ayane]
+name_ja = "白砂あやね"
+color = "#54A2E5"
+group = "nijisanji"
+
+[Madoka]
+name_ja = "水面まどか"
+color = "#FF8184"
+group = "nijisanji"
+
+[Otokotora]
+name_ja = "男虎"
+color = "#442657"
+group = "nijisanji"
+
+[Eita]
+name_ja = "九里詠太"
+color = "#CC8F7A"
+group = "nijisanji"
+
+[Iruka]
+name_ja = "小々波いるか"
+color = "#4270B2"
+group = "nijisanji"
+
+[Ayumu]
+name_ja = "千凛あゆむ"
+color = "#543298"
+group = "nijisanji"
+
+[Daichi]
+name_ja = "塚原大地"
+color = "#4A4A5C"
+group = "nijisanji"
+
+[Kotone]
+name_ja = "御子神琴音"
+color = "#D0669A"
+group = "nijisanji"
+
+[Reina]
+name_ja = "Rei7"
+color = "#4BB3CE"
+group = "nijisanji"
+
+[Rayon]
+name_ja = "レヨン"
+color = "#558E8D"
+group = "nijisanji"
+
+[Sumire]
+name_ja = "花芽すみれ"
+color = "#B0C4DE"
+group = "vspo"
+
+[Nazuna]
+name_ja = "花芽なずな"
+color = "#FABEDC"
+group = "vspo"
+
+[Toto]
+name_ja = "小雀とと"
+color = "#F5EB4A"
+group = "vspo"
+
+[Uruha]
+name_ja = "一ノ瀬うるは"
+color = "#4182FA"
+group = "vspo"
+
+[Noah]
+name_ja = "胡桃のあ"
+color = "#FFDBFE"
+group = "vspo"
+
+[Mimi]
+name_ja = "兎咲ミミ"
+color = "#C7B2D6"
+group = "vspo"
+
+[Sena]
+name_ja = "空澄セナ"
+color = "#FFFFFF"
+group = "vspo"
+
+[Hinano]
+name_ja = "橘ひなの"
+color = "#FA96C8"
+group = "vspo"
+
+[Lisa]
+name_ja = "英リサ"
+color = "#D1DE79"
+group = "vspo"
+
+[Ren]
+name_ja = "如月れん"
+color = "#BE2152"
+group = "vspo"
+
+[Qpi]
+name_ja = "神成きゅぴ"
+color = "#FFD23C"
+group = "vspo"
+
+[Beni]
+name_ja = "八雲べに"
+color = "#85CAB3"
+group = "vspo"
+
+[Ema]
+name_ja = "藍沢エマ"
+color = "#B4F1F9"
+group = "vspo"
+
+[Runa]
+name_ja = "紫宮るな"
+color = "#D6ADFF"
+group = "vspo"
+
+[Tsuna]
+name_ja = "猫汰つな"
+color = "#FF3652"
+group = "vspo"
+
+[Ramune]
+name_ja = "白波らむね"
+color = "#8ECED9"
+group = "vspo"
+
+[Met]
+name_ja = "小森めと"
+color = "#FBA03F"
+group = "vspo"
+
+[Akarin]
+name_ja = "夢野あかり"
+color = "#FF998D"
+group = "vspo"
+
+[Kuromu]
+name_ja = "夜乃くろむ"
+color = "#909EC8"
+group = "vspo"
+
+[Kokage]
+name_ja = "紡木こかげ"
+color = "#5195E1"
+group = "vspo"
+
+[Yuuhi]
+name_ja = "千燈ゆうひ"
+color = "#ED784A"
+group = "vspo"
+
+[Hanabi]
+name_ja = "蝶屋はなび"
+color = "#EA5506"
+group = "vspo"
+
+[Moka]
+name_ja = "甘結もか"
+color = "#ECA0AA"
+group = "vspo"
+
+[Saine]
+name_ja = "銀城サイネ"
+color = "#58535E"
+group = "vspo"
+
+[Chise]
+name_ja = "龍巻ちせ"
+color = "#BEFF77"
+group = "vspo"
