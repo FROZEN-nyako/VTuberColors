@@ -10,7 +10,7 @@ const COLORS_DATA = TOML.parsefile(DATA_PATH)
     @test !isempty(COLORS_DATA)
     for (identifier, metadata) in COLORS_DATA
         @test occursin(r"^[A-Z][A-Za-z0-9]*$", identifier)
-        @test metadata["group"] in ("hololive", "nijisanji", "vspo")
+        @test !isempty(metadata["group"])
         @test occursin(r"^#[0-9A-F]{6}$", metadata["color"])
         @test parse(Colorant, metadata["color"]) isa Colorant
     end

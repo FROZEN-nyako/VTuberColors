@@ -8,8 +8,6 @@ export vtuber_color, vtuber_info
 const VTUBER_COLORS = Dict{Symbol,Colorant}()
 const VTUBER_INFO = Dict{Symbol,NamedTuple}()
 const VTUBER_INDEX = Dict{String,Symbol}()
-
-const _VALID_GROUPS = Set(["hololive", "nijisanji", "vspo"])
 const _HEX_RE = r"^#[0-9A-Fa-f]{6}$"
 
 _data_path() = normpath(joinpath(@__DIR__, "..", "data", "colors.toml"))
@@ -32,7 +30,6 @@ function _load_colors!()
         group = String(metadata["group"])
         color_hex = uppercase(String(metadata["color"]))
 
-        group in _VALID_GROUPS || throw(ArgumentError("invalid group for $identifier: $group"))
         occursin(_HEX_RE, color_hex) || throw(ArgumentError("invalid color for $identifier: $color_hex"))
 
         color = parse(Colorant, color_hex)
