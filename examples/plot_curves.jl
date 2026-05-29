@@ -21,8 +21,8 @@ plt = plot(
     legend = :topleft,
 )
 
-plot!(plt, x, x .^ 2; label = "x^2", color = Aqua, linewidth = 3)
-plot!(plt, x, x .^ 3; label = "x^3", color = Toko, linewidth = 3)
+plot!(plt, x, x .^ 2; label = "x^2", color = Pute, linewidth = 3)
+plot!(plt, x, x .^ 3; label = "x^3", color = Eli, linewidth = 3)
 
 savefig(plt, "vcolors_curves.png")
 display(plt)
