@@ -9,8 +9,9 @@ const VTUBER_COLORS = Dict{Symbol,Colorant}()
 const VTUBER_INFO = Dict{Symbol,NamedTuple}()
 const VTUBER_INDEX = Dict{String,Symbol}()
 const _HEX_RE = r"^#[0-9A-Fa-f]{6}$"
+const _DATA_PATH = normpath(joinpath(@__DIR__, "..", "data", "colors.toml"))
 
-_data_path() = normpath(joinpath(@__DIR__, "..", "data", "colors.toml"))
+_data_path() = _DATA_PATH
 
 function _lookup_key(name::Union{String,Symbol})
     raw = String(name)
@@ -51,6 +52,7 @@ function _load_colors!()
     return nothing
 end
 
+include_dependency(_data_path())
 _load_colors!()
 
 """
