@@ -1,0 +1,297 @@
+[SorAZ]
+name = "SorAZ"
+members = ["Sora", "AZKi"]
+agency = "hololive"
+
+[MiComet]
+name = "miComet"
+members = ["Miko", "Suisei"]
+agency = "hololive"
+
+[HololiveGamers]
+name = "ホロライブゲーマーズ"
+members = ["Fubuki", "Mio", "Okayu", "Korone"]
+agency = "hololive"
+
+[NePoLaBo]
+name = "ねぽらぼ"
+members = ["Lamy", "Nene", "Botan", "Polka"]
+agency = "hololive"
+
+[HoloX]
+name = "秘密結社holoX"
+members = ["Laplus", "Lui", "Koyori", "Chloe", "Iroha"]
+agency = "hololive"
+
+[HoloFantasy]
+name = "ホロライブファンタジー"
+members = ["Pekora", "Rushia", "Flare", "Noel", "Marine"]
+agency = "hololive"
+
+[HoloForce]
+name = "ホロふぉーす"
+members = ["Kanata", "Coco", "Watame", "Towa", "Luna"]
+agency = "hololive"
+
+[Shiraken]
+name = "不知火建設"
+members = ["Flare", "Polka", "Miko", "Suisei", "Noel"]
+agency = "hololive"
+
+[AyaFubuMi]
+name = "いろはにほへっと あやふぶみ"
+members = ["Ayame", "Fubuki", "Mio"]
+agency = "hololive"
+
+[NEGIU]
+name = "NEGI☆U"
+members = ["Aqua", "Subaru", "Nene"]
+agency = "hololive"
+
+[FAMS]
+name = "FAMS"
+members = ["Fubuki", "Ayame", "Mio", "Subaru"]
+agency = "hololive"
+
+[OKFAMS]
+name = "OKFAMS"
+members = ["Okayu", "Korone", "Fubuki", "Ayame", "Mio", "Subaru"]
+agency = "hololive"
+
+[SMOK]
+name = "SMOK"
+members = ["Subaru", "Mio", "Okayu", "Korone"]
+agency = "hololive"
+
+[ReGLOSS]
+name = "ReGLOSS"
+members = ["Ao", "Kanade", "Ririka", "Raden", "Hajime"]
+agency = "hololive"
+
+[FLOWGLOW]
+name = "FLOW GLOW"
+members = ["Riona", "Niko", "Su", "Chihaya", "Vivi"]
+agency = "hololive"
+
+[JKGumi]
+name = "JK組"
+members = ["Mito", "Kaede", "Rin"]
+agency = "nijisanji"
+
+[LoliGumi]
+name = "ロリ組"
+members = ["Chihiro", "Alice", "Kazaki", "Ichigo"]
+agency = "nijisanji"
+
+[Sutorobea]
+name = "すとろべあ"
+members = ["Ichigo", "Kazaki"]
+agency = "nijisanji"
+
+[BreastGun]
+name = "ブレスト軍"
+members = ["Chihiro", "Ichigo"]
+agency = "nijisanji"
+
+[PoSanke]
+name = "ポ三家"
+members = ["Amamya", "Pute", "Eli"]
+agency = "nijisanji"
+
+[ChroNoiR]
+name = "ChroNoiR"
+members = ["Kanae", "Kuzuha"]
+agency = "nijisanji"
+
+[Togabito]
+name = "咎人"
+aliases = ["†咎人†"]
+members = ["Kenmochi", "Gaku"]
+agency = "nijisanji"
+
+[Trigger]
+name = "トリガー"
+members = ["Kenmochi", "Riri", "Gaku"]
+agency = "nijisanji"
+
+[HappyTrigger]
+name = "ハッピートリガー"
+members = ["Kenmochi", "Riri", "Gaku", "Mugi"]
+agency = "nijisanji"
+
+[SakuYui]
+name = "さくゆい"
+members = ["Sasaki", "Shiina"]
+agency = "nijisanji"
+
+[Sanbaka]
+name = "さんばか"
+aliases = ["三馬鹿"]
+members = ["Ange", "Toko", "Lize"]
+agency = "nijisanji"
+
+[Nornis]
+name = "Nornis"
+members = ["Toko", "Chima"]
+agency = "nijisanji"
+
+[DokuzuHonsha]
+name = "ド葛本社"
+members = ["Dola", "Kuzuha", "Himawari", "Yashiro"]
+agency = "nijisanji"
+
+[Zushiri]
+name = "ずしり"
+members = ["Kuzuha", "Shiina", "Ririmu"]
+agency = "nijisanji"
+
+[Orikou]
+name = "おりコウ"
+members = ["Ririmu", "Kou"]
+agency = "nijisanji"
+
+[KanaChiKuzu]
+name = "かなちーくず"
+members = ["Kanae", "Chihiro", "Kuzuha"]
+agency = "nijisanji"
+
+[KanaeYou]
+name = "叶え葉"
+members = ["Kanae", "Youko"]
+agency = "nijisanji"
+
+[RRR]
+name = "RRR"
+members = ["Rion", "Mikoto", "Rikiichi"]
+agency = "nijisanji"
+
+[GunKan]
+name = "ぐんかん"
+members = ["Gundo", "Kanda"]
+agency = "nijisanji"
+
+[SMC]
+name = "SMC組"
+members = ["Hakase", "Rena", "Kagami"]
+agency = "nijisanji"
+
+[MagicLab]
+name = "マジックラボ"
+members = ["Hakase", "Rena"]
+agency = "nijisanji"
+
+[ROFMAO]
+name = "ROF-MAO"
+members = ["Kagami", "Kenmochi", "Fuwa", "Kaida"]
+agency = "nijisanji"
+
+[Mesherz]
+name = "メッシャーズ"
+members = ["Akina", "Mayuzumi", "Fuwa"]
+agency = "nijisanji"
+
+[FuwaGusa]
+name = "ふわぐさ"
+members = ["Fuwa", "Akina"]
+agency = "nijisanji"
+
+[VACHSS]
+name = "VACHSS"
+members = ["Kuzuha", "Kanae", "Kagami", "Fuwa", "Yumeoi", "Kenmochi"]
+agency = "nijisanji"
+
+[VALZ]
+name = "VΔLZ"
+members = ["Genzuki", "Nagao", "Kaida"]
+agency = "nijisanji"
+
+[LeJouet]
+name = "le jouet"
+members = ["Ryushen", "Yumeoi", "Kagami"]
+agency = "nijisanji"
+
+[RainDrops]
+name = "Rain Drops"
+members = ["Elu", "Masaru", "Ryushen", "Rikiichi", "Meiji", "Akina"]
+agency = "nijisanji"
+
+[Selejo]
+name = "世怜音女学院"
+members = ["Akane", "Sango", "Kohaku", "Hisui", "Chigusa"]
+agency = "nijisanji"
+
+[VOLTACTION]
+name = "VOLTACTION"
+members = ["Kanato", "Hibari", "Shikinagi", "Seraph"]
+agency = "nijisanji"
+
+[Idios]
+name = "Idios"
+members = ["Toru", "Akari", "Roco", "Rika", "Nozomi", "Sophia", "Meruto"]
+agency = "nijisanji"
+
+[NeetGumi]
+name = "にーと組"
+members = ["Toru", "Akari"]
+agency = "nijisanji"
+
+[TorokkoGumi]
+name = "とろっこ組"
+members = ["Toru", "Roco"]
+agency = "nijisanji"
+
+[Oriens]
+name = "Oriens"
+members = ["Ittetsu", "Wen", "Rito", "Mana"]
+agency = "nijisanji"
+
+[Dytica]
+name = "Dytica"
+members = ["Sho", "Kagetsu", "Rou", "Rai"]
+agency = "nijisanji"
+
+[3SKM]
+name = "3SKM"
+members = ["Yusei", "Kaisei", "Ness"]
+agency = "nijisanji"
+
+[Speciale]
+name = "Speciale"
+members = ["Suzuna", "Berry", "Tamako", "Soma", "Trout"]
+agency = "nijisanji"
+
+[Ayakaki]
+name = "いずれ菖蒲か杜若"
+members = ["Riko", "Nana", "Kisara", "Momone", "Runrun"]
+agency = "nijisanji"
+
+[YoiYume]
+name = "今宵、××と夢を見る。"
+aliases = ["よいゆめ"]
+members = ["Nonoha", "Shino", "Mikaru", "Miku"]
+agency = "nijisanji"
+
+[Suprea]
+name = "すぷれあ"
+members = ["Reo", "Yuno", "Isumi", "Tsubasa"]
+agency = "nijisanji"
+
+[Y4T4]
+name = "Y4T4"
+members = ["Reina", "Otokotora", "Kotone", "Daichi", "Ayumu", "Eita", "Iruka", "Rayon"]
+agency = "nijisanji"
+
+[LupinusVirtualGames]
+name = "Lupinus Virtual Games"
+members = ["Sumire", "Nazuna", "Toto", "Uruha"]
+agency = "vspo"
+
+[IrisBlackGames]
+name = "Iris Black Games"
+members = ["Noah", "Hinano", "Ren"]
+agency = "vspo"
+
+[CattleyaReginaGames]
+name = "Cattleya Regina Games"
+members = ["Mimi", "Sena", "Lisa"]
+agency = "vspo"

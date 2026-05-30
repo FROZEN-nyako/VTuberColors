@@ -1,9 +1,3 @@
-using Pkg
-
-Pkg.develop(path=joinpath(homedir(), ".julia", "dev", "VTuberColors"))
-
-Pkg.instantiate()
-
 using Plots
 using vcolors
 
