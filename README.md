@@ -18,7 +18,7 @@ VTuber representative colors for Julia plotting.
 
 ```julia
 using Pkg
-Pkg.add(url="https://github.com/FROZEN-nyako/VTuberColors.jl")
+Pkg.add(url="https://github.com/FROZEN-nyako/VTuberColors")
 ```
 
 从本地 checkout 开发安装：
